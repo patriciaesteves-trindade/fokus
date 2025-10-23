@@ -1,5 +1,8 @@
 import { StyleSheet, Text, View } from "react-native";
 import { TaskItem } from "../../components/TaskItem";
+import { FokusButton } from "../../components/FokusButton";
+import { IconPlus } from "../../components/Icons";
+import { router } from "expo-router";
 
 export default function Task(){
     return(
@@ -17,6 +20,12 @@ export default function Task(){
                         text={'Estudar React Native'}
                     />
                 </View>
+                <FokusButton 
+                    title={'Adicionar nova tarefa'}
+                    icon={<IconPlus />}
+                    outline
+                    onPress={() => router.navigate('/add-task')}
+                />
             </View>
         </View>
     )
